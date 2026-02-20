@@ -1,0 +1,21 @@
+ID, name, position, working hours, basic salary/hourly salary, overtime compensation
+D001,Kovács Anna,intellectual,8,720000,30%
+D002,Nagy Péter,intellectual,6,580000,25%
+D003,Szabó Éva,intellectual,4,450000,40%
+D004,Tóth Gábor,intellectual,8,830000,20%
+D005,Varga Zsófia,intellectual,6,610000,35%
+D006,Kiss Márton,intellectual,4,420000,30%
+D007,Molnár Dóra,intellectual,8,900000,50%
+D008,Horváth László,intellectual,6,670000,20%
+D009,Balogh Réka,intellectual,4,480000,25%
+D010,Farkas Bence,intellectual,8,760000,30%
+D011,Papp István,manual,10,2800,50%
+D012,Juhász Katalin,manual,7,2400,25%
+D013,Lakatos Tamás,manual,12,3100,30%
+D014,Mészáros Noémi,manual,5,2200,20%
+D015,Oláh Levente,manual,8,2600,40%
+D016,Simon Eszter,manual,4,2000,25%
+D017,Rácz Zoltán,manual,9,2900,35%
+D018,Fekete Júlia,manual,2,1800,20%
+D019,Szilágyi András,manual,6,2500,30%
+D020,Takács Boglárka,manual,11,3200,50%
